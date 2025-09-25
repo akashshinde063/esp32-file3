@@ -1,0 +1,10 @@
+This is test content for the ESP32 file download speed test.
+Each line is approximately 80 characters long.
+Repeat this block multiple times to increase file size.
+This will help simulate a realistic download from an HTTPS server.
+You can change the content or add more lines as needed.
+This is to ensure the file is more than 500 KB or 1 MB for speed testing.
+Testing large files ensures accurate measurements for throughput testing.
+ESP32 can handle large files using a good buffer size and SPIFFS setup.
+Make sure to upload this to GitHub and use the RAW file URL in your sketch.
+This line ends the block. Repeat again.
